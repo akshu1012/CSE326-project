@@ -1,0 +1,1360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Confero 2.0 | Conference Management Platform</title>
+
+    <meta name="description"
+        content="Confero is a modern conference management platform for speakers, sessions, rooms, schedules and attendees.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =================================
+         RIGHT SIDE VERTICAL NAVIGATION
+    ================================== -->
+
+    <header class="side-navbar">
+
+        <a href="#home" class="side-logo">C<span>.</span></a>
+
+        <nav class="side-links">
+
+            <a href="#home" class="side-link active" title="Home">
+                <span>⌂</span>
+            </a>
+
+            <a href="#about" class="side-link" title="About">
+                <span>◈</span>
+            </a>
+
+            <a href="#speakers" class="side-link" title="Speakers">
+                <span>♙</span>
+            </a>
+
+            <a href="#sessions" class="side-link" title="Sessions">
+                <span>▦</span>
+            </a>
+
+            <a href="#rooms" class="side-link" title="Rooms">
+                <span>⌑</span>
+            </a>
+
+            <a href="#schedule" class="side-link" title="Schedule">
+                <span>◷</span>
+            </a>
+
+            <a href="#dashboard" class="side-link" title="Dashboard">
+                <span>▣</span>
+            </a>
+
+            <a href="#updates" class="side-link" title="Updates">
+                <span>♧</span>
+            </a>
+
+        </nav>
+
+        <a href="#register" class="side-register" title="Register">
+            ↗
+        </a>
+
+    </header>
+
+
+    <!-- =================================
+         HERO SECTION
+    ================================== -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-orb orb-one"></div>
+        <div class="hero-orb orb-two"></div>
+
+        <div class="container hero-layout">
+
+            <div class="hero-content reveal">
+
+                <div class="eyebrow">
+                    <span class="live-dot"></span>
+                    THE FUTURE OF CONFERENCES
+                </div>
+
+                <h1>
+                    Ideas Meet
+                    <span>Innovation.</span>
+                </h1>
+
+                <p>
+                    Experience a smarter way to connect, collaborate
+                    and create opportunities. One platform for
+                    managing every part of your conference journey.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#register" class="btn btn-primary">
+                        Register Now ↗
+                    </a>
+
+                    <a href="#sessions" class="btn btn-outline">
+                        Explore Sessions
+                    </a>
+
+                </div>
+
+                <div class="hero-meta">
+
+                    <div>
+                        <strong>500+</strong>
+                        <span>ATTENDEES</span>
+                    </div>
+
+                    <div>
+                        <strong>25+</strong>
+                        <span>EXPERT SPEAKERS</span>
+                    </div>
+
+                    <div>
+                        <strong>30+</strong>
+                        <span>SESSIONS</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual reveal">
+
+                <div class="hero-image-frame">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1000"
+                        alt="Conference audience">
+
+                </div>
+
+                <div class="floating-card floating-top">
+                    <span class="live-dot"></span>
+                    LIVE CONFERENCE
+                </div>
+
+                <div class="floating-card floating-bottom">
+
+                    <div class="floating-icon">✦</div>
+
+                    <div>
+                        <strong>Connect & Grow</strong>
+                        <p>Ideas that create impact</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-bottom-line"></div>
+
+    </section>
+
+
+    <!-- =================================
+         COUNTDOWN
+    ================================== -->
+
+    <section class="countdown-section">
+
+        <div class="container countdown-wrapper">
+
+            <div class="countdown-heading">
+
+                <div class="eyebrow">SAVE THE DATE</div>
+
+                <h2>Something Big Is Coming.</h2>
+
+                <p>25 November 2026 | 09:00 AM</p>
+
+            </div>
+
+            <div class="countdown" id="countdown">
+
+                <div class="count-box">
+                    <strong id="days">00</strong>
+                    <span>DAYS</span>
+                </div>
+
+                <div class="count-box">
+                    <strong id="hours">00</strong>
+                    <span>HOURS</span>
+                </div>
+
+                <div class="count-box">
+                    <strong id="minutes">00</strong>
+                    <span>MINUTES</span>
+                </div>
+
+                <div class="count-box">
+                    <strong id="seconds">00</strong>
+                    <span>SECONDS</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         ABOUT SECTION
+    ================================== -->
+
+    <section class="section about-section" id="about">
+
+        <div class="container about-grid">
+
+            <div class="about-image reveal">
+
+                <img
+                    src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=1000"
+                    alt="Conference meeting">
+
+                <div class="image-label">
+                    <strong>01</strong>
+                    <span>ONE PLATFORM. ENDLESS POSSIBILITIES.</span>
+                </div>
+
+            </div>
+
+
+            <div class="about-content reveal">
+
+                <div class="eyebrow">ABOUT THE PLATFORM</div>
+
+                <h2>
+                    Conference Management,
+                    <span>Reimagined.</span>
+                </h2>
+
+                <p>
+                    Confero is an integrated conference-management
+                    platform designed to simplify the entire
+                    conference experience.
+                </p>
+
+                <p>
+                    From speaker profiles and session planning to
+                    attendee registration, room management and
+                    personalized agendas, everything is available
+                    in one organized platform.
+                </p>
+
+                <div class="about-list">
+
+                    <div>✓ Easy attendee registration</div>
+                    <div>✓ Smart session management</div>
+                    <div>✓ Real-time capacity demonstration</div>
+                    <div>✓ Personalized conference agenda</div>
+                    <div>✓ Important event announcements</div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SPEAKERS
+    ================================== -->
+
+    <section class="section speakers-section" id="speakers">
+
+        <div class="container">
+
+            <div class="section-title reveal">
+
+                <div class="eyebrow">MEET THE EXPERTS</div>
+
+                <h2>Our Featured <span>Speakers.</span></h2>
+
+                <p>
+                    Learn from experienced professionals and
+                    innovative thinkers who are shaping tomorrow.
+                </p>
+
+            </div>
+
+
+            <div class="speaker-grid">
+
+                <div class="speaker-card reveal">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600"
+                        alt="Speaker profile">
+
+                    <div class="speaker-info">
+
+                        <span class="speaker-category">TECHNOLOGY</span>
+
+                        <h3>Dr. Alex Morgan</h3>
+
+                        <p>AI Research Scientist</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="speaker-card reveal">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600"
+                        alt="Speaker profile">
+
+                    <div class="speaker-info">
+
+                        <span class="speaker-category">INNOVATION</span>
+
+                        <h3>Sarah Williams</h3>
+
+                        <p>Innovation Consultant</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="speaker-card reveal">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600"
+                        alt="Speaker profile">
+
+                    <div class="speaker-info">
+
+                        <span class="speaker-category">BUSINESS</span>
+
+                        <h3>James Anderson</h3>
+
+                        <p>Startup Founder</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="speaker-card reveal">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=600"
+                        alt="Speaker profile">
+
+                    <div class="speaker-info">
+
+                        <span class="speaker-category">DESIGN</span>
+
+                        <h3>Emily Carter</h3>
+
+                        <p>Senior UX Designer</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         SESSIONS
+    ================================== -->
+
+    <section class="section sessions-section" id="sessions">
+
+        <div class="container">
+
+            <div class="section-title reveal">
+
+                <div class="eyebrow">EXPLORE THE PROGRAM</div>
+
+                <h2>Discover Our <span>Sessions.</span></h2>
+
+                <p>
+                    Explore interesting topics, discover new ideas
+                    and add your favourite sessions to your agenda.
+                </p>
+
+            </div>
+
+
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-filter="all">
+                    All Sessions
+                </button>
+
+                <button class="filter-btn" data-filter="technology">
+                    Technology
+                </button>
+
+                <button class="filter-btn" data-filter="business">
+                    Business
+                </button>
+
+                <button class="filter-btn" data-filter="design">
+                    Design
+                </button>
+
+            </div>
+
+
+            <div class="session-grid">
+
+                <div class="session-card reveal" data-category="technology">
+
+                    <div class="session-top">
+                        <span class="session-number">01</span>
+                        <span class="session-label">TECHNOLOGY</span>
+                    </div>
+
+                    <h3>Artificial Intelligence & Future Innovation</h3>
+
+                    <p>
+                        Explore the future of artificial intelligence
+                        and its applications across industries.
+                    </p>
+
+                    <div class="session-meta">
+                        <span>09:00 AM</span>
+                        <span>Room A</span>
+                    </div>
+
+                    <button class="agenda-add" data-id="ai">
+                        + Add to Agenda
+                    </button>
+
+                </div>
+
+
+                <div class="session-card reveal" data-category="technology">
+
+                    <div class="session-top">
+                        <span class="session-number">02</span>
+                        <span class="session-label">TECHNOLOGY</span>
+                    </div>
+
+                    <h3>Modern Web Development</h3>
+
+                    <p>
+                        Discover modern web technologies and
+                        next-generation digital experiences.
+                    </p>
+
+                    <div class="session-meta">
+                        <span>11:00 AM</span>
+                        <span>Room B</span>
+                    </div>
+
+                    <button class="agenda-add" data-id="web">
+                        + Add to Agenda
+                    </button>
+
+                </div>
+
+
+                <div class="session-card reveal" data-category="business">
+
+                    <div class="session-top">
+                        <span class="session-number">03</span>
+                        <span class="session-label">BUSINESS</span>
+                    </div>
+
+                    <h3>Digital Business Innovation</h3>
+
+                    <p>
+                        Understand how digital transformation
+                        changes modern business strategies.
+                    </p>
+
+                    <div class="session-meta">
+                        <span>02:00 PM</span>
+                        <span>Room C</span>
+                    </div>
+
+                    <button class="agenda-add" data-id="business">
+                        + Add to Agenda
+                    </button>
+
+                </div>
+
+
+                <div class="session-card reveal" data-category="technology">
+
+                    <div class="session-top">
+                        <span class="session-number">04</span>
+                        <span class="session-label">TECHNOLOGY</span>
+                    </div>
+
+                    <h3>Data Science & Analytics</h3>
+
+                    <p>
+                        Learn how data-driven decisions can
+                        transform organizations.
+                    </p>
+
+                    <div class="session-meta">
+                        <span>03:00 PM</span>
+                        <span>Room A</span>
+                    </div>
+
+                    <button class="agenda-add" data-id="data">
+                        + Add to Agenda
+                    </button>
+
+                </div>
+
+
+                <div class="session-card reveal" data-category="design">
+
+                    <div class="session-top">
+                        <span class="session-number">05</span>
+                        <span class="session-label">DESIGN</span>
+                    </div>
+
+                    <h3>Creative UI & UX Design</h3>
+
+                    <p>
+                        Discover the principles behind
+                        meaningful digital product design.
+                    </p>
+
+                    <div class="session-meta">
+                        <span>04:00 PM</span>
+                        <span>Room B</span>
+                    </div>
+
+                    <button class="agenda-add" data-id="design">
+                        + Add to Agenda
+                    </button>
+
+                </div>
+
+
+                <div class="session-card reveal" data-category="business">
+
+                    <div class="session-top">
+                        <span class="session-number">06</span>
+                        <span class="session-label">BUSINESS</span>
+                    </div>
+
+                    <h3>Startup & Entrepreneurship</h3>
+
+                    <p>
+                        Explore startup strategies and
+                        building successful businesses.
+                    </p>
+
+                    <div class="session-meta">
+                        <span>05:00 PM</span>
+                        <span>Room C</span>
+                    </div>
+
+                    <button class="agenda-add" data-id="startup">
+                        + Add to Agenda
+                    </button>
+
+                </div>
+
+            </div>
+
+            <p id="emptyFilter" class="empty-filter" hidden>
+                No sessions available in this category.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         ROOMS
+    ================================== -->
+
+    <section class="section rooms-section" id="rooms">
+
+        <div class="container">
+
+            <div class="section-title reveal">
+
+                <div class="eyebrow">VENUE INFORMATION</div>
+
+                <h2>Explore Our <span>Conference Rooms.</span></h2>
+
+                <p>
+                    Dedicated spaces for meaningful discussions,
+                    presentations and collaborative experiences.
+                </p>
+
+            </div>
+
+
+            <div class="room-grid">
+
+                <div class="room-card reveal">
+
+                    <div class="room-icon">▣</div>
+
+                    <h3>Innovation Hall</h3>
+
+                    <p>Main presentations and keynote sessions.</p>
+
+                    <strong>200</strong>
+
+                    <span>Maximum Capacity</span>
+
+                </div>
+
+
+                <div class="room-card reveal">
+
+                    <div class="room-icon orchid">◇</div>
+
+                    <h3>Creative Studio</h3>
+
+                    <p>Workshops and interactive discussions.</p>
+
+                    <strong>100</strong>
+
+                    <span>Maximum Capacity</span>
+
+                </div>
+
+
+                <div class="room-card reveal">
+
+                    <div class="room-icon crimson">✦</div>
+
+                    <h3>Future Lounge</h3>
+
+                    <p>Networking and business conversations.</p>
+
+                    <strong>80</strong>
+
+                    <span>Maximum Capacity</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         THREE DAY SCHEDULE
+    ================================== -->
+
+    <section class="section schedule-section" id="schedule">
+
+        <div class="container">
+
+            <div class="section-title reveal">
+
+                <div class="eyebrow">PLAN YOUR EXPERIENCE</div>
+
+                <h2>Conference <span>Schedule.</span></h2>
+
+                <p>
+                    A complete three-day overview of the
+                    conference activities and sessions.
+                </p>
+
+            </div>
+
+
+            <div class="schedule-tabs">
+
+                <button class="day-btn active" data-day="day1">
+                    DAY 01
+                </button>
+
+                <button class="day-btn" data-day="day2">
+                    DAY 02
+                </button>
+
+                <button class="day-btn" data-day="day3">
+                    DAY 03
+                </button>
+
+            </div>
+
+
+            <div class="schedule-panel" id="day1">
+
+                <div class="timeline-item">
+                    <div class="timeline-time">09:00 AM</div>
+                    <div>
+                        <h3>Opening Ceremony</h3>
+                        <p>Welcome address and conference introduction.</p>
+                        <small>MAIN HALL</small>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">10:00 AM</div>
+                    <div>
+                        <h3>AI & Future Innovation</h3>
+                        <p>Discover emerging technologies and AI.</p>
+                        <small>ROOM A</small>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">12:00 PM</div>
+                    <div>
+                        <h3>Networking Lunch</h3>
+                        <p>Connect with speakers and attendees.</p>
+                        <small>LOUNGE</small>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">02:00 PM</div>
+                    <div>
+                        <h3>Digital Business Innovation</h3>
+                        <p>Learn about modern business strategies.</p>
+                        <small>ROOM C</small>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="schedule-panel" id="day2" hidden>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">09:30 AM</div>
+                    <div>
+                        <h3>Modern Web Development</h3>
+                        <p>Explore modern frontend technologies.</p>
+                        <small>ROOM B</small>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">11:30 AM</div>
+                    <div>
+                        <h3>Data Science Workshop</h3>
+                        <p>Discover data analytics and visualization.</p>
+                        <small>ROOM A</small>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">02:00 PM</div>
+                    <div>
+                        <h3>Creative Design Workshop</h3>
+                        <p>Build better digital user experiences.</p>
+                        <small>ROOM B</small>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">04:00 PM</div>
+                    <div>
+                        <h3>Expert Networking</h3>
+                        <p>Meet professionals and industry experts.</p>
+                        <small>LOUNGE</small>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="schedule-panel" id="day3" hidden>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">09:00 AM</div>
+                    <div>
+                        <h3>Startup Innovation</h3>
+                        <p>Explore entrepreneurship opportunities.</p>
+                        <small>ROOM C</small>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">11:00 AM</div>
+                    <div>
+                        <h3>Technology Panel Discussion</h3>
+                        <p>Experts discuss the future of technology.</p>
+                        <small>MAIN HALL</small>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">02:00 PM</div>
+                    <div>
+                        <h3>Innovation Showcase</h3>
+                        <p>Presentations of creative project ideas.</p>
+                        <small>MAIN HALL</small>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">04:00 PM</div>
+                    <div>
+                        <h3>Closing Ceremony</h3>
+                        <p>Certificates and conference conclusion.</p>
+                        <small>MAIN HALL</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         REGISTRATION
+    ================================== -->
+
+    <section class="section registration-section" id="register">
+
+        <div class="container registration-layout">
+
+            <div class="registration-intro reveal">
+
+                <div class="eyebrow">BE PART OF THE EXPERIENCE</div>
+
+                <h2>
+                    Your Next Big
+                    <span>Opportunity Starts Here.</span>
+                </h2>
+
+                <p>
+                    Register for Confero and become part of an
+                    inspiring community of innovators, professionals
+                    and technology enthusiasts.
+                </p>
+
+                <div class="registration-benefits">
+
+                    <p>✓ Simple online registration</p>
+
+                    <p>✓ Select your preferred session</p>
+
+                    <p>✓ Build your personal agenda</p>
+
+                    <p>✓ Stay updated with conference news</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="registration-form-box reveal">
+
+                <h3>Attendee Registration</h3>
+
+                <p class="form-subtitle">
+                    Enter your details to join the conference.
+                </p>
+
+                <form id="registrationForm">
+
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your full name"
+                        required>
+
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required>
+
+
+                    <label for="phone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter your phone number"
+                        required>
+
+
+                    <label for="attendeeType">Attendee Type</label>
+
+                    <select id="attendeeType" required>
+
+                        <option value="">Choose attendee type</option>
+
+                        <option value="Student">Student</option>
+
+                        <option value="Professional">Professional</option>
+
+                        <option value="Speaker">Speaker</option>
+
+                        <option value="Guest">Guest</option>
+
+                    </select>
+
+
+                    <label for="selectedSession">Preferred Session</label>
+
+                    <select id="selectedSession" required>
+
+                        <option value="">Choose your session</option>
+
+                        <option value="ai">Artificial Intelligence</option>
+
+                        <option value="web">Modern Web Development</option>
+
+                        <option value="business">Digital Business Innovation</option>
+
+                        <option value="data">Data Science</option>
+
+                        <option value="design">Creative UI/UX Design</option>
+
+                        <option value="startup">Startup Innovation</option>
+
+                    </select>
+
+
+                    <button type="submit" class="btn btn-primary form-submit">
+                        Complete Registration →
+                    </button>
+
+                    <p id="registrationMessage" role="status" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         CAPACITY MANAGEMENT
+    ================================== -->
+
+    <section class="section capacity-section" id="capacity">
+
+        <div class="container">
+
+            <div class="section-title reveal">
+
+                <div class="eyebrow">SMART SEAT MANAGEMENT</div>
+
+                <h2>Session <span>Availability.</span></h2>
+
+                <p>
+                    Track available seats and monitor session
+                    capacity through an interactive dashboard.
+                </p>
+
+            </div>
+
+
+            <div class="capacity-grid">
+
+                <div class="capacity-card reveal" data-capacity="ai">
+
+                    <div class="capacity-heading">
+                        <h3>Artificial Intelligence</h3>
+                        <span>ROOM A</span>
+                    </div>
+
+                    <div class="capacity-numbers">
+                        <strong class="booked-count">150</strong>
+                        <span>/ 200 Seats Booked</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div class="progress-fill"></div>
+                    </div>
+
+                    <p class="remaining-text">50 seats remaining</p>
+
+                </div>
+
+
+                <div class="capacity-card reveal" data-capacity="web">
+
+                    <div class="capacity-heading">
+                        <h3>Web Development</h3>
+                        <span>ROOM B</span>
+                    </div>
+
+                    <div class="capacity-numbers">
+                        <strong class="booked-count">75</strong>
+                        <span>/ 100 Seats Booked</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div class="progress-fill"></div>
+                    </div>
+
+                    <p class="remaining-text">25 seats remaining</p>
+
+                </div>
+
+
+                <div class="capacity-card reveal" data-capacity="business">
+
+                    <div class="capacity-heading">
+                        <h3>Business Innovation</h3>
+                        <span>ROOM C</span>
+                    </div>
+
+                    <div class="capacity-numbers">
+                        <strong class="booked-count">60</strong>
+                        <span>/ 80 Seats Booked</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div class="progress-fill"></div>
+                    </div>
+
+                    <p class="remaining-text">20 seats remaining</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         PERSONAL DASHBOARD
+    ================================== -->
+
+    <section class="section dashboard-section" id="dashboard">
+
+        <div class="container">
+
+            <div class="section-title reveal">
+
+                <div class="eyebrow">YOUR CONFERENCE SPACE</div>
+
+                <h2>Personal <span>Dashboard.</span></h2>
+
+                <p>
+                    Manage your registration and keep your
+                    favourite conference sessions organized.
+                </p>
+
+            </div>
+
+
+            <div class="dashboard-welcome reveal" id="dashboardWelcome">
+
+                <div>
+
+                    <div class="eyebrow">ATTENDEE PORTAL</div>
+
+                    <h3>Welcome to Confero!</h3>
+
+                    <p>
+                        Register for the event to personalize your dashboard.
+                    </p>
+
+                </div>
+
+                <div class="dashboard-symbol">✦</div>
+
+            </div>
+
+
+            <div class="dashboard-stats">
+
+                <div class="stat-card reveal">
+
+                    <span>REGISTRATION STATUS</span>
+
+                    <strong id="dashboardStatus">Not Registered</strong>
+
+                </div>
+
+
+                <div class="stat-card reveal">
+
+                    <span>ATTENDEE CATEGORY</span>
+
+                    <strong id="dashboardType">---</strong>
+
+                </div>
+
+
+                <div class="stat-card reveal">
+
+                    <span>MY SELECTED SESSIONS</span>
+
+                    <strong id="agendaBadge">0 Sessions</strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="personal-agenda reveal">
+
+                <div class="agenda-heading">
+
+                    <div>
+                        <div class="eyebrow">MY PERSONAL PLAN</div>
+                        <h3>My Conference Agenda</h3>
+                    </div>
+
+                    <span class="agenda-count">
+                        <span id="agendaCount">0</span> Selected
+                    </span>
+
+                </div>
+
+
+                <div class="my-agenda" id="myAgenda">
+
+                    <p class="empty-agenda">
+                        Your agenda is empty. Add sessions from the Sessions section.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         ANNOUNCEMENTS
+    ================================== -->
+
+    <section class="section announcements-section" id="updates">
+
+        <div class="container">
+
+            <div class="section-title reveal">
+
+                <div class="eyebrow">LATEST INFORMATION</div>
+
+                <h2>News & <span>Announcements.</span></h2>
+
+                <p>
+                    Stay informed about important conference
+                    updates and upcoming activities.
+                </p>
+
+            </div>
+
+
+            <div class="announcement-grid">
+
+                <div class="announcement-card reveal">
+
+                    <span class="announcement-date">20 NOVEMBER 2026</span>
+
+                    <h3>Registration Is Open!</h3>
+
+                    <p>
+                        Attendee registration is now available.
+                        Reserve your place and select your preferred session.
+                    </p>
+
+                    <span class="announcement-type">
+                        REGISTRATION UPDATE
+                    </span>
+
+                </div>
+
+
+                <div class="announcement-card reveal">
+
+                    <span class="announcement-date">18 NOVEMBER 2026</span>
+
+                    <h3>Meet Our Expert Speakers</h3>
+
+                    <p>
+                        Discover the professionals and innovators
+                        joining us for the conference.
+                    </p>
+
+                    <span class="announcement-type orchid-text">
+                        SPEAKER UPDATE
+                    </span>
+
+                </div>
+
+
+                <div class="announcement-card reveal">
+
+                    <span class="announcement-date">15 NOVEMBER 2026</span>
+
+                    <h3>Conference Schedule Released</h3>
+
+                    <p>
+                        The three-day conference schedule is available.
+                        Plan your sessions in advance.
+                    </p>
+
+                    <span class="announcement-type crimson-text">
+                        EVENT UPDATE
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         CONTACT SECTION
+    ================================== -->
+
+    <section class="contact-section">
+
+        <div class="container contact-content reveal">
+
+            <div class="eyebrow">LET'S CONNECT</div>
+
+            <h2>Ideas Start With A Conversation.</h2>
+
+            <p>
+                Have questions about registration or conference sessions?
+                We would love to hear from you.
+            </p>
+
+            <a href="mailto:hello@confero.example" class="btn btn-primary">
+                Contact Our Team ↗
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         FOOTER
+    ================================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+
+                <a href="#home" class="logo footer-logo">
+                    Confero<span>.</span>
+                </a>
+
+                <p>
+                    An integrated conference-management platform
+                    designed to make every event simpler,
+                    smarter and more connected.
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3>Explore</h3>
+
+                <a href="#about">About Us</a>
+
+                <a href="#speakers">Speakers</a>
+
+                <a href="#sessions">Sessions</a>
+
+                <a href="#schedule">Schedule</a>
+
+            </div>
+
+
+            <div>
+
+                <h3>Management</h3>
+
+                <a href="#rooms">Conference Rooms</a>
+
+                <a href="#capacity">Seat Availability</a>
+
+                <a href="#dashboard">My Dashboard</a>
+
+                <a href="#register">Registration</a>
+
+            </div>
+
+
+            <div>
+
+                <h3>Contact</h3>
+
+                <p>hello@confero.example</p>
+
+                <p>Conference Support Team</p>
+
+                <a href="#updates">Latest Updates</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Confero. All Rights Reserved.</p>
+
+            <p>Designed with <span>♥</span> for innovation.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
