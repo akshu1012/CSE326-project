@@ -4,67 +4,41 @@
    Conference Management Platform
 ========================================= */
 
+document.body.classList.add("js-ready");
 
 /* =========================================
-   1. CONFERENCE COUNTDOWN
+1. CONFERENCE COUNTDOWN
 ========================================= */
 
-const eventDate = new Date(
-    "November 25, 2026 09:00:00"
-).getTime();
+// Updated to a future date so the countdown runs (change to your desired date)
+const eventDate = new Date("December 25, 2026 09:00:00").getTime();
+
+let countdownTimer;
 
 function updateCountdown() {
-
     const now = new Date().getTime();
     const difference = eventDate - now;
 
     if (difference <= 0) {
-
         document.getElementById("countdown").innerHTML =
             "<h3>The conference has started!</h3>";
-
-        clearInterval(countdownTimer);
+        if (countdownTimer) clearInterval(countdownTimer);
         return;
-
     }
 
-    const days = Math.floor(
-        difference / (1000 * 60 * 60 * 24)
-    );
+    const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((difference % (1000 * 60)) / 1000);
 
-    const hours = Math.floor(
-        (difference % (1000 * 60 * 60 * 24)) /
-        (1000 * 60 * 60)
-    );
-
-    const minutes = Math.floor(
-        (difference % (1000 * 60 * 60)) /
-        (1000 * 60)
-    );
-
-    const seconds = Math.floor(
-        (difference % (1000 * 60)) / 1000
-    );
-
-    document.getElementById("days").textContent =
-        String(days).padStart(2, "0");
-
-    document.getElementById("hours").textContent =
-        String(hours).padStart(2, "0");
-
-    document.getElementById("minutes").textContent =
-        String(minutes).padStart(2, "0");
-
-    document.getElementById("seconds").textContent =
-        String(seconds).padStart(2, "0");
-
+    document.getElementById("days").textContent = String(days).padStart(2, "0");
+    document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+    document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+    document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
 }
 
 updateCountdown();
-
-const countdownTimer = setInterval(updateCountdown, 1000);
-
-
+countdownTimer = setInterval(updateCountdown, 1000);
 /* =========================================
    2. RIGHT SIDE NAVIGATION
 ========================================= */
